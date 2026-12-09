@@ -62,6 +62,7 @@ window.ETHERIAL_CONTENT = {
     {artist:'yua',media:'yuaExcerpt',poster:'assets/yua-cinematic-excerpt-poster.jpg',duration:'00:15',title:{en:'Cinematic excerpt',ko:'시네마틱 클립'},description:{en:'A closer look at Yua, in character.',ko:'캐릭터 속 Yua를 더 가까이 만납니다.'}}
   ],
   media: {
+    hybrid:{title:'HYBRID',subtitle:{en:'Wonhoso · K-pop artist',ko:'원호소 · 케이팝 아티스트'},youtube:'r1HMuOB-SmE',url:'https://www.youtube.com/shorts/r1HMuOB-SmE',portrait:true},
     yuaExcerpt:{title:'Yua',subtitle:{en:'Cinematic excerpt',ko:'시네마틱 클립'},file:'assets/yua-cinematic-excerpt.mp4',poster:'assets/yua-cinematic-excerpt-poster.jpg',portrait:true},
     zionPiano:{title:'Zion',subtitle:{en:'At the red piano · Cinematic scene',ko:'붉은 피아노 앞에서 · 시네마틱 장면'},file:'assets/zion-red-piano.mp4',poster:'assets/zion-red-piano-poster.jpg',portrait:true},
     aelric:{title:'Aelric',subtitle:{en:'Performance clip · Official channel',ko:'퍼포먼스 클립 · 공식 채널'},youtube:'9nMEYIHIUrY',url:'https://www.youtube.com/shorts/9nMEYIHIUrY',portrait:true},
@@ -84,3 +85,4 @@ window.ETHERIAL_CONTENT.artists.find(a=>a.id==='wonhoso').editorial=[{image:'ass
 window.ETHERIAL_CONTENT.artists.find(a=>a.id==='zion').works.unshift({label:{en:'At the red piano — Cinematic scene',ko:'붉은 피아노 앞에서 — 시네마틱 장면'},media:'zionPiano'});
 
 window.ETHERIAL_CONTENT.artists.find(a=>a.id==='yua').works.unshift({label:{en:'Cinematic excerpt',ko:'시네마틱 클립'},media:'yuaExcerpt'});
+window.ETHERIAL_CONTENT.artists.find(a=>a.id==='wonhoso').works.unshift({label:{en:'HYBRID — Hybrid Pop',ko:'HYBRID — 하이브리드 팝'},media:'hybrid'});
