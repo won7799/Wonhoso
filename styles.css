@@ -159,3 +159,27 @@ html[lang=ko] .profile-korean{display:none}
   .editorial-main h1{font-size:52px}
   .editorial-section{margin-top:48px}
 }
+.brand-marquee{padding:52px 0 58px;border-top:1px solid var(--line);background:var(--ink)}
+.brand-marquee-title{width:calc(100% - var(--gutter)*2);max-width:1600px;margin:0 auto 28px}
+.brand-marquee-viewport{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.brand-marquee-track{display:flex;width:max-content;animation:brand-marquee 58s linear infinite}
+.brand-marquee-viewport:hover .brand-marquee-track{animation-play-state:paused}
+.brand-marquee-set{display:flex;align-items:center;gap:clamp(52px,6.4vw,92px);margin:0;padding:0 clamp(52px,6.4vw,92px) 0 0;list-style:none}
+.brand-marquee-set li{display:flex;align-items:center;flex:0 0 auto;height:32px}
+.brand-marquee-set img{height:28px;width:auto;max-width:none;opacity:.9}
+@keyframes brand-marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.artist-profile-page>.brand-marquee{width:100vw;margin-top:56px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+@media(max-width:760px){
+  .brand-marquee{padding:40px 0 44px}
+  .brand-marquee-title{margin-bottom:22px}
+  .brand-marquee-set{gap:40px;padding-right:40px}
+  .brand-marquee-set li{height:26px}
+  .brand-marquee-set img{height:22px}
+  .artist-profile-page>.brand-marquee{margin-top:36px}
+}
+@media(prefers-reduced-motion:reduce){
+  .brand-marquee-viewport{overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .brand-marquee-track{display:flex;width:auto;transform:none;justify-content:center;animation:none}
+  .brand-marquee-set[aria-hidden=true]{display:none}
+  .brand-marquee-set{flex-wrap:wrap;justify-content:center;row-gap:26px;width:min(1080px,calc(100% - var(--gutter)*2));margin-inline:auto;padding-right:0}
+}
