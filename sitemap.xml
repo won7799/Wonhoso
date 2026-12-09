@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://etherialagency.com/</loc><lastmod>2026-10-20</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://etherialagency.com/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://etherialagency.com/create.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://etherialagency.com/partnerships.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://etherialagency.com/work.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://etherialagency.com/mallow.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://etherialagency.com/contact.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://etherialagency.com/privacy.html</loc><lastmod>2026-10-20</lastmod></url>
-  <url><loc>https://etherialagency.com/artists/wonhoso/</loc><lastmod>2026-10-20</lastmod></url>
-  <url><loc>https://etherialagency.com/journal/wonhoso-virtual-twin/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://etherialagency.com/artists/wonhoso/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://etherialagency.com/journal/wonhoso-virtual-twin/</loc><lastmod>2026-12-09</lastmod></url>
+  <url>
+    <loc>https://etherialagency.com/hybrid/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://etherialagency.com/assets/hybrid/poster-1080.jpg</video:thumbnail_loc>
+      <video:title>HYBRID</video:title>
+      <video:description>HYBRID by Wonhoso, a K-pop artist. One person, two worlds. Hybrid Pop (H-Pop) is a new category in music. 케이팝 아티스트 원호소의 HYBRID. 한 사람, 두 개의 세계. 하이브리드 팝.</video:description>
+      <video:content_loc>https://etherialagency.com/assets/hybrid/web-1080.mp4</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/r1HMuOB-SmE</video:player_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-12-05</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url><loc>https://etherialagency.com/hybrid-pop/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
